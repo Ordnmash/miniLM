@@ -3,9 +3,9 @@ import torch.nn as nn
 import torch.optim as optim
 import torch.nn.functional as F
 
-def get_data(self, state='train', batch_size=1): 
-  x = []
-  y = []
+def get_data(self, state='train', batch_size=1) -> torch.tensor: 
+  x:list = []
+  y:list = []
   encoded_data = self.enctrain if state == 'train' else self.encval
 
   for _ in range(batch_size):
