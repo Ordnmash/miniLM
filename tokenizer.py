@@ -25,10 +25,10 @@ def updateVoc(token:str):
 
 def refactor(pair: tuple[int]) -> list:
   
-  token = ''.join(itos[i] for i in pair)
+  token:str = ''.join(itos[i] for i in pair)
   updateVoc(token)
-  new_data = []
-  i        = 0
+  new_data:list = []
+  i:int     = 0
 
   while i < len(enc_data) - (len(pair) - 1):
     p = tuple([enc_data[i+j] for j in range(len(pair))])
